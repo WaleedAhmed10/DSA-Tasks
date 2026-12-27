@@ -1,2 +1,5 @@
-# ThirdSem-Projects
-Data Structures &amp; Algorithms in C++ related Projects are done in this repository
+# DSA Tasks
+
+A collection of Data Structures and Algorithms tasks and assignments implemented in C++.
+Covers topics such as recursion, linked lists, stacks, queues, binary trees, and binary search trees.
+Includes lab work and course assignments for practicing fundamental DSA concepts.
